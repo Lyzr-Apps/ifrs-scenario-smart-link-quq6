@@ -1,0 +1,112 @@
+{
+  "agent_name": "Disclosure Report Agent",
+  "agent_id": "6998b9bfa84911a83d1ac141",
+  "description": "Compiles all scenario narratives, financial impact tables, and risk matrices into a structured board-ready disclosure report aligned with IFRS S2 format requirements, including methodology notes and assumption audit trail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "report_title": "string",
+      "executive_summary": "string",
+      "sections": [
+        {
+          "section_number": "string",
+          "section_title": "string",
+          "content": "string",
+          "tables": [
+            {
+              "table_title": "string",
+              "headers": [
+                "string"
+              ],
+              "rows": [
+                [
+                  "string"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "methodology_appendix": {
+        "assumptions": [
+          "string"
+        ],
+        "data_sources": [
+          "string"
+        ],
+        "calculation_methods": [
+          "string"
+        ]
+      },
+      "audit_trail": [
+        {
+          "step": "string",
+          "timestamp": "string",
+          "description": "string",
+          "agent_used": "string"
+        }
+      ],
+      "ifrs_s2_references": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "report_title": "Title of the disclosure report",
+      "executive_summary": "Executive summary of the report",
+      "sections": [
+        {
+          "section_number": "sample string",
+          "section_title": "sample string",
+          "content": "sample string",
+          "tables": [
+            {
+              "table_title": "sample string",
+              "headers": [
+                "sample string"
+              ],
+              "rows": [
+                [
+                  "sample string"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "methodology_appendix": {
+        "assumptions": [
+          "sample string"
+        ],
+        "data_sources": [
+          "sample string"
+        ],
+        "calculation_methods": [
+          "sample string"
+        ]
+      },
+      "audit_trail": [
+        {
+          "step": "sample string",
+          "timestamp": "sample string",
+          "description": "sample string",
+          "agent_used": "sample string"
+        }
+      ],
+      "ifrs_s2_references": [
+        "sample string"
+      ]
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

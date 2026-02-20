@@ -1,0 +1,142 @@
+{
+  "agent_name": "Scenario Analysis Agent",
+  "agent_id": "6998b9bee5ae4890f6e2be86",
+  "description": "Generates detailed scenario narratives covering physical risks (acute/chronic) and transition risks (policy, technology, market, reputation) under multiple climate pathways (1.5\u00b0C, 2\u00b0C, 3\u00b0C+) for the selected SASB industry, aligned with IFRS S2 paragraphs 22-24",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "industry": "string",
+      "sector": "string",
+      "pathways": [
+        {
+          "pathway_name": "string",
+          "physical_risks": {
+            "acute_risks": [
+              {
+                "risk_name": "string",
+                "description": "string",
+                "severity": "string",
+                "ifrs_reference": "string"
+              }
+            ],
+            "chronic_risks": [
+              {
+                "risk_name": "string",
+                "description": "string",
+                "severity": "string",
+                "ifrs_reference": "string"
+              }
+            ]
+          },
+          "transition_risks": {
+            "policy_risks": [
+              {
+                "risk_name": "string",
+                "description": "string",
+                "severity": "string",
+                "ifrs_reference": "string"
+              }
+            ],
+            "technology_risks": [
+              {
+                "risk_name": "string",
+                "description": "string",
+                "severity": "string",
+                "ifrs_reference": "string"
+              }
+            ],
+            "market_risks": [
+              {
+                "risk_name": "string",
+                "description": "string",
+                "severity": "string",
+                "ifrs_reference": "string"
+              }
+            ],
+            "reputation_risks": [
+              {
+                "risk_name": "string",
+                "description": "string",
+                "severity": "string",
+                "ifrs_reference": "string"
+              }
+            ]
+          },
+          "key_assumptions": [
+            "string"
+          ]
+        }
+      ],
+      "methodology_notes": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "industry": "The SASB industry analyzed",
+      "sector": "The SASB sector",
+      "pathways": [
+        {
+          "pathway_name": "e.g. 1.5C, 2C, 3C+",
+          "physical_risks": {
+            "acute_risks": [
+              {
+                "risk_name": "sample string",
+                "description": "sample string",
+                "severity": "sample string",
+                "ifrs_reference": "sample string"
+              }
+            ],
+            "chronic_risks": [
+              {
+                "risk_name": "sample string",
+                "description": "sample string",
+                "severity": "sample string",
+                "ifrs_reference": "sample string"
+              }
+            ]
+          },
+          "transition_risks": {
+            "policy_risks": [
+              {
+                "risk_name": "sample string",
+                "description": "sample string",
+                "severity": "sample string",
+                "ifrs_reference": "sample string"
+              }
+            ],
+            "technology_risks": [
+              {
+                "risk_name": "sample string",
+                "description": "sample string",
+                "severity": "sample string",
+                "ifrs_reference": "sample string"
+              }
+            ],
+            "market_risks": [
+              {
+                "risk_name": "sample string",
+                "description": "sample string",
+                "severity": "sample string",
+                "ifrs_reference": "sample string"
+              }
+            ],
+            "reputation_risks": [
+              {
+                "risk_name": "sample string",
+                "description": "sample string",
+                "severity": "sample string",
+                "ifrs_reference": "sample string"
+              }
+            ]
+          },
+          "key_assumptions": [
+            "sample string"
+          ]
+        }
+      ],
+      "methodology_notes": "Methodology notes for the analysis"
+    }
+  }
+}

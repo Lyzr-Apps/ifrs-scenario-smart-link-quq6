@@ -1,0 +1,112 @@
+{
+  "agent_name": "Financial Impact Agent",
+  "agent_id": "6998b9bea7b64acab9966936",
+  "description": "Quantifies financial impacts across revenue, operating costs, capital expenditure, and asset valuations under each scenario pathway for the selected SASB industry, producing structured financial tables with time horizons (short/medium/long-term)",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "industry": "string",
+      "pathways": [
+        {
+          "pathway_name": "string",
+          "time_horizons": [
+            {
+              "period": "string",
+              "period_label": "string",
+              "revenue_impact": {
+                "percentage_change": "string",
+                "direction": "string",
+                "description": "string",
+                "range_low": "string",
+                "range_high": "string"
+              },
+              "operating_cost_impact": {
+                "percentage_change": "string",
+                "direction": "string",
+                "description": "string",
+                "range_low": "string",
+                "range_high": "string"
+              },
+              "capex_requirements": {
+                "percentage_change": "string",
+                "direction": "string",
+                "description": "string",
+                "range_low": "string",
+                "range_high": "string"
+              },
+              "asset_valuation_impact": {
+                "percentage_change": "string",
+                "direction": "string",
+                "description": "string",
+                "range_low": "string",
+                "range_high": "string"
+              },
+              "net_financial_impact": {
+                "summary": "string",
+                "severity": "string"
+              }
+            }
+          ],
+          "assumptions": [
+            "string"
+          ]
+        }
+      ],
+      "methodology": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "industry": "The SASB industry analyzed",
+      "pathways": [
+        {
+          "pathway_name": "sample string",
+          "time_horizons": [
+            {
+              "period": "short_term, medium_term, or long_term",
+              "period_label": "e.g. 0-5 Years",
+              "revenue_impact": {
+                "percentage_change": "sample string",
+                "direction": "sample string",
+                "description": "sample string",
+                "range_low": "sample string",
+                "range_high": "sample string"
+              },
+              "operating_cost_impact": {
+                "percentage_change": "sample string",
+                "direction": "sample string",
+                "description": "sample string",
+                "range_low": "sample string",
+                "range_high": "sample string"
+              },
+              "capex_requirements": {
+                "percentage_change": "sample string",
+                "direction": "sample string",
+                "description": "sample string",
+                "range_low": "sample string",
+                "range_high": "sample string"
+              },
+              "asset_valuation_impact": {
+                "percentage_change": "sample string",
+                "direction": "sample string",
+                "description": "sample string",
+                "range_low": "sample string",
+                "range_high": "sample string"
+              },
+              "net_financial_impact": {
+                "summary": "sample string",
+                "severity": "sample string"
+              }
+            }
+          ],
+          "assumptions": [
+            "sample string"
+          ]
+        }
+      ],
+      "methodology": "Overall methodology description"
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "agent_name": "Risk Matrix Agent",
+  "agent_id": "6998b9bfa84911a83d1ac13f",
+  "description": "Produces risk and opportunity matrices by SASB industry with likelihood/severity scoring, materiality assessments, and cross-industry comparison capabilities aligned with IFRS S1 general requirements",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "industry": "string",
+      "sector": "string",
+      "risks": [
+        {
+          "risk_name": "string",
+          "risk_type": "string",
+          "category": "string",
+          "likelihood": "number",
+          "severity": "number",
+          "materiality_score": "number",
+          "description": "string",
+          "sasb_topic": "string",
+          "ifrs_reference": "string"
+        }
+      ],
+      "opportunities": [
+        {
+          "opportunity_name": "string",
+          "category": "string",
+          "strategic_relevance": "number",
+          "potential_impact": "string",
+          "description": "string"
+        }
+      ],
+      "peer_industries": [
+        {
+          "industry_name": "string",
+          "top_risk": "string",
+          "average_materiality": "number"
+        }
+      ],
+      "materiality_rankings": [
+        {
+          "item_name": "string",
+          "item_type": "string",
+          "materiality_score": "number",
+          "rank": "number"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "result": {
+      "industry": "The SASB industry analyzed",
+      "sector": "The SASB sector",
+      "risks": [
+        {
+          "risk_name": "sample string",
+          "risk_type": "Physical or Transition",
+          "category": "e.g. Acute, Policy, Technology",
+          "likelihood": 0,
+          "severity": 0,
+          "materiality_score": 0,
+          "description": "sample string",
+          "sasb_topic": "sample string",
+          "ifrs_reference": "sample string"
+        }
+      ],
+      "opportunities": [
+        {
+          "opportunity_name": "sample string",
+          "category": "sample string",
+          "strategic_relevance": 0,
+          "potential_impact": "sample string",
+          "description": "sample string"
+        }
+      ],
+      "peer_industries": [
+        {
+          "industry_name": "sample string",
+          "top_risk": "sample string",
+          "average_materiality": 0
+        }
+      ],
+      "materiality_rankings": [
+        {
+          "item_name": "sample string",
+          "item_type": "Risk or Opportunity",
+          "materiality_score": 0,
+          "rank": 0
+        }
+      ]
+    }
+  }
+}
